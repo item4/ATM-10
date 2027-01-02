@@ -184,6 +184,7 @@ ServerEvents.tags('entity_type', allthemods => {
   }
 
   allthemods.add('c:capturing_not_supported', 'mekanism:robit');
+  allthemods.add('neovitae:vortex_blacklist', 'mekanism:robit');
     
   allthemods.add('allthemods:jank_blacklist', [
     "@iceandfire",
